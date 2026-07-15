@@ -1,0 +1,18 @@
+{
+  "name": "hash-tai-xiu-vip-js",
+  "version": "3.1.0",
+  "description": "Bot MD5/SHA256 dự đoán Tài Xỉu - Chuyển 1:1 từ Python, tối ưu Render",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.32.0",
+    "moment-timezone": "^0.5.46",
+    "mathjs": "^13.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
